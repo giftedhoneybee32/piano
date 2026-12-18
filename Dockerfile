@@ -10,5 +10,4 @@ RUN uvx --from elevenlabs-mcp python -c "print('cached')" || true
 
 EXPOSE 8000
 
-CMD sh -c "supergateway --stdio 'uvx elevenlabs-mcp' --port ${PORT:-8000} --
-cors"
+CMD ["sh", "-c", "supergateway --stdio 'uvx elevenlabs-mcp' --port ${PORT:-8000} --cors"]
